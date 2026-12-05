@@ -1,6 +1,7 @@
 using System.Diagnostics;
 using System.Linq;
 using System.Threading.Tasks;
+using labapp.Areas.Gravity.Data;
 using labapp.Models;
 using labapp.Models.ef;
 using Microsoft.AspNetCore.Builder;
@@ -22,6 +23,9 @@ public class Program
         var builder = WebApplication.CreateBuilder(args);
 
         // Add services to the container.
+
+        builder.Services.AddDbContext<GravityContext>(o =>
+            o.UseSqlite(builder.Configuration.GetConnectionString("Gravity")));
         
         // --- Część E: Rejestracja filtra wyjątku GLOBALNIE ---
         builder.Services.AddControllersWithViews(o => o.Filters.Add<GlobalExceptionFilter>());

@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tirex\\Downloads\\labolatoriumASP-lab5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{38FF96D3-5BAA-44B5-A962-D5A182E034BC}|labapp\\labapp.csproj|c:\\users\\tirex\\downloads\\labolatoriumasp-lab5\\labapp\\views\\book\\xss.cshtml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{38FF96D3-5BAA-44B5-A962-D5A182E034BC}|labapp\\labapp.csproj|solutionrelative:labapp\\views\\book\\xss.cshtml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38FF96D3-5BAA-44B5-A962-D5A182E034BC}|labapp\\labapp.csproj|c:\\users\\tirex\\downloads\\labolatoriumasp-lab5\\labapp\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38FF96D3-5BAA-44B5-A962-D5A182E034BC}|labapp\\labapp.csproj|solutionrelative:labapp\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38FF96D3-5BAA-44B5-A962-D5A182E034BC}|labapp\\labapp.csproj|c:\\users\\tirex\\downloads\\labolatoriumasp-lab5\\labapp\\views\\book\\index.cshtml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{38FF96D3-5BAA-44B5-A962-D5A182E034BC}|labapp\\labapp.csproj|solutionrelative:labapp\\views\\book\\index.cshtml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38FF96D3-5BAA-44B5-A962-D5A182E034BC}|labapp\\labapp.csproj|c:\\users\\tirex\\downloads\\labolatoriumasp-lab5\\labapp\\areas\\admin\\controllers\\authorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38FF96D3-5BAA-44B5-A962-D5A182E034BC}|labapp\\labapp.csproj|solutionrelative:labapp\\areas\\admin\\controllers\\authorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38FF96D3-5BAA-44B5-A962-D5A182E034BC}|labapp\\labapp.csproj|c:\\users\\tirex\\downloads\\labolatoriumasp-lab5\\labapp\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38FF96D3-5BAA-44B5-A962-D5A182E034BC}|labapp\\labapp.csproj|solutionrelative:labapp\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38FF96D3-5BAA-44B5-A962-D5A182E034BC}|labapp\\labapp.csproj|c:\\users\\tirex\\downloads\\labolatoriumasp-lab5\\labapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38FF96D3-5BAA-44B5-A962-D5A182E034BC}|labapp\\labapp.csproj|solutionrelative:labapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Xss.cshtml",
+              "DocumentMoniker": "C:\\Users\\tirex\\Downloads\\labolatoriumASP-lab5\\labapp\\Views\\Book\\Xss.cshtml",
+              "RelativeDocumentMoniker": "labapp\\Views\\Book\\Xss.cshtml",
+              "ToolTip": "C:\\Users\\tirex\\Downloads\\labolatoriumASP-lab5\\labapp\\Views\\Book\\Xss.cshtml",
+              "RelativeToolTip": "labapp\\Views\\Book\\Xss.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-31T12:49:08.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\tirex\\Downloads\\labolatoriumASP-lab5\\labapp\\Views\\Book\\Index.cshtml",
+              "RelativeDocumentMoniker": "labapp\\Views\\Book\\Index.cshtml",
+              "ToolTip": "C:\\Users\\tirex\\Downloads\\labolatoriumASP-lab5\\labapp\\Views\\Book\\Index.cshtml",
+              "RelativeToolTip": "labapp\\Views\\Book\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-31T12:28:24.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\tirex\\Downloads\\labolatoriumASP-lab5\\labapp\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "labapp\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\tirex\\Downloads\\labolatoriumASP-lab5\\labapp\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "labapp\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T12:27:59.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthorsController.cs",
+              "DocumentMoniker": "C:\\Users\\tirex\\Downloads\\labolatoriumASP-lab5\\labapp\\Areas\\Admin\\Controllers\\AuthorsController.cs",
+              "RelativeDocumentMoniker": "labapp\\Areas\\Admin\\Controllers\\AuthorsController.cs",
+              "ToolTip": "C:\\Users\\tirex\\Downloads\\labolatoriumASP-lab5\\labapp\\Areas\\Admin\\Controllers\\AuthorsController.cs",
+              "RelativeToolTip": "labapp\\Areas\\Admin\\Controllers\\AuthorsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T12:27:57.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "C:\\Users\\tirex\\Downloads\\labolatoriumASP-lab5\\labapp\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "labapp\\Controllers\\BookController.cs",
+              "ToolTip": "C:\\Users\\tirex\\Downloads\\labolatoriumASP-lab5\\labapp\\Controllers\\BookController.cs",
+              "RelativeToolTip": "labapp\\Controllers\\BookController.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAYwJEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T12:26:55.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\tirex\\Downloads\\labolatoriumASP-lab5\\labapp\\Program.cs",
+              "RelativeDocumentMoniker": "labapp\\Program.cs",
+              "ToolTip": "C:\\Users\\tirex\\Downloads\\labolatoriumASP-lab5\\labapp\\Program.cs",
+              "RelativeToolTip": "labapp\\Program.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAD4v0IAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T12:03:52.333Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

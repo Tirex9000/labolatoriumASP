@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tirex\\Downloads\\labolatoriumASP-lab5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{38FF96D3-5BAA-44B5-A962-D5A182E034BC}|labapp\\labapp.csproj|c:\\users\\tirex\\downloads\\labolatoriumasp-lab5\\labapp\\gravity\\models\\metadata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38FF96D3-5BAA-44B5-A962-D5A182E034BC}|labapp\\labapp.csproj|solutionrelative:labapp\\gravity\\models\\metadata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38FF96D3-5BAA-44B5-A962-D5A182E034BC}|labapp\\labapp.csproj|c:\\users\\tirex\\downloads\\labolatoriumasp-lab5\\labapp\\gravity\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38FF96D3-5BAA-44B5-A962-D5A182E034BC}|labapp\\labapp.csproj|solutionrelative:labapp\\gravity\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38FF96D3-5BAA-44B5-A962-D5A182E034BC}|labapp\\labapp.csproj|c:\\users\\tirex\\downloads\\labolatoriumasp-lab5\\labapp\\gravity\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38FF96D3-5BAA-44B5-A962-D5A182E034BC}|labapp\\labapp.csproj|solutionrelative:labapp\\gravity\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38FF96D3-5BAA-44B5-A962-D5A182E034BC}|labapp\\labapp.csproj|c:\\users\\tirex\\downloads\\labolatoriumasp-lab5\\labapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38FF96D3-5BAA-44B5-A962-D5A182E034BC}|labapp\\labapp.csproj|solutionrelative:labapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38FF96D3-5BAA-44B5-A962-D5A182E034BC}|labapp\\labapp.csproj|c:\\users\\tirex\\downloads\\labolatoriumasp-lab5\\labapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{38FF96D3-5BAA-44B5-A962-D5A182E034BC}|labapp\\labapp.csproj|solutionrelative:labapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38FF96D3-5BAA-44B5-A962-D5A182E034BC}|labapp\\labapp.csproj|c:\\users\\tirex\\downloads\\labolatoriumasp-lab5\\labapp\\models\\ef\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38FF96D3-5BAA-44B5-A962-D5A182E034BC}|labapp\\labapp.csproj|solutionrelative:labapp\\models\\ef\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38FF96D3-5BAA-44B5-A962-D5A182E034BC}|labapp\\labapp.csproj|c:\\users\\tirex\\downloads\\labolatoriumasp-lab5\\labapp\\models\\isbnattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38FF96D3-5BAA-44B5-A962-D5A182E034BC}|labapp\\labapp.csproj|solutionrelative:labapp\\models\\isbnattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\tirex\\Downloads\\labolatoriumASP-lab5\\labapp\\Gravity\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "labapp\\Gravity\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\tirex\\Downloads\\labolatoriumASP-lab5\\labapp\\Gravity\\Models\\Book.cs",
+              "RelativeToolTip": "labapp\\Gravity\\Models\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T11:31:06.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Author.cs",
+              "DocumentMoniker": "C:\\Users\\tirex\\Downloads\\labolatoriumASP-lab5\\labapp\\Gravity\\Models\\Author.cs",
+              "RelativeDocumentMoniker": "labapp\\Gravity\\Models\\Author.cs",
+              "ToolTip": "C:\\Users\\tirex\\Downloads\\labolatoriumASP-lab5\\labapp\\Gravity\\Models\\Author.cs",
+              "RelativeToolTip": "labapp\\Gravity\\Models\\Author.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T11:31:05.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Metadata.cs",
+              "DocumentMoniker": "C:\\Users\\tirex\\Downloads\\labolatoriumASP-lab5\\labapp\\Gravity\\Models\\Metadata.cs",
+              "RelativeDocumentMoniker": "labapp\\Gravity\\Models\\Metadata.cs",
+              "ToolTip": "C:\\Users\\tirex\\Downloads\\labolatoriumASP-lab5\\labapp\\Gravity\\Models\\Metadata.cs",
+              "RelativeToolTip": "labapp\\Gravity\\Models\\Metadata.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T10:56:40.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\tirex\\Downloads\\labolatoriumASP-lab5\\labapp\\appsettings.json",
+              "RelativeDocumentMoniker": "labapp\\appsettings.json",
+              "ToolTip": "C:\\Users\\tirex\\Downloads\\labolatoriumASP-lab5\\labapp\\appsettings.json",
+              "RelativeToolTip": "labapp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-31T10:54:22.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\tirex\\Downloads\\labolatoriumASP-lab5\\labapp\\Models\\ef\\AppDBContext.cs",
+              "RelativeDocumentMoniker": "labapp\\Models\\ef\\AppDBContext.cs",
+              "ToolTip": "C:\\Users\\tirex\\Downloads\\labolatoriumASP-lab5\\labapp\\Models\\ef\\AppDBContext.cs",
+              "RelativeToolTip": "labapp\\Models\\ef\\AppDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T10:29:16.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IsbnAttribute.cs",
+              "DocumentMoniker": "C:\\Users\\tirex\\Downloads\\labolatoriumASP-lab5\\labapp\\Models\\IsbnAttribute.cs",
+              "RelativeDocumentMoniker": "labapp\\Models\\IsbnAttribute.cs",
+              "ToolTip": "C:\\Users\\tirex\\Downloads\\labolatoriumASP-lab5\\labapp\\Models\\IsbnAttribute.cs",
+              "RelativeToolTip": "labapp\\Models\\IsbnAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T10:27:49.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\tirex\\Downloads\\labolatoriumASP-lab5\\labapp\\Program.cs",
+              "RelativeDocumentMoniker": "labapp\\Program.cs",
+              "ToolTip": "C:\\Users\\tirex\\Downloads\\labolatoriumASP-lab5\\labapp\\Program.cs",
+              "RelativeToolTip": "labapp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T10:25:39.431Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

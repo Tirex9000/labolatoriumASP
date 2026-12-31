@@ -1,0 +1,16 @@
+﻿@{ ViewData["Title"] = "Demo XSS"; }
+<h2>Demonstracja XSS (Lab 6)</h2>
+<p>Podaj parametr <code>comment</code>, np. <code>&lt;script&gt;alert('XSS')&lt;/script&gt;</code>. Dodaj <code>&amp;unsafeMode=true</code>, aby użyć <code>Html.Raw</code>.</p>
+
+<div class="card mb-3">
+    <div class="card-header">Bezpiecznie: <code>@@ViewBag.Comment</code> (kodowanie HTML)</div>
+    <div class="card-body">@ViewBag.Comment</div>
+</div>
+
+@if (ViewBag.Unsafe == true)
+{
+    <div class="card border-danger">
+        <div class="card-header text-danger">PODATNE: <code>@@Html.Raw(...)</code></div>
+        <div class="card-body">@Html.Raw(ViewBag.Comment)</div>
+    </div>
+}

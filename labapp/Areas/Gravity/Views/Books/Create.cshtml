@@ -1,0 +1,41 @@
+﻿@model labapp.Gravity.Models.Book
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ViewData["Title"] = "Dodaj książkę (Gravity)";
+}
+
+<h2>Dodaj książkę (Gravity)</h2>
+
+<form asp-action="Create" method="post" class="w-50">
+    <div asp-validation-summary="All" class="text-danger mb-3"></div>
+
+    <div class="mb-3">
+        <label asp-for="Title" class="form-label"></label>
+        <input asp-for="Title" class="form-control" />
+        <span asp-validation-for="Title" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Isbn13" class="form-label"></label>
+        <input asp-for="Isbn13" class="form-control" />
+        <span asp-validation-for="Isbn13" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="LanguageId" class="form-label"></label>
+        <select asp-for="LanguageId" asp-items="ViewBag.LanguageId" class="form-select">
+            <option value="">— wybierz język —</option>
+        </select>
+        <span asp-validation-for="LanguageId" class="text-danger"></span>
+    </div>
+
+    <partial name="_PublisherLookup" model="Model" />
+
+    <button type="submit" class="btn btn-primary">Zapisz</button>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+    <script src="~/js/publisher-lookup.js" asp-append-version="true"></script>
+}

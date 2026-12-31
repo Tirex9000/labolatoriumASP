@@ -1,0 +1,18 @@
+﻿@model labapp.Gravity.Models.Book
+<div class="mb-3" data-publisher-lookup>
+    <label asp-for="PublisherId" class="form-label"></label>
+    <div class="input-group mb-1">
+        <input type="search" class="form-control" data-lookup-filter autocomplete="off"
+               placeholder="Fragment nazwy wydawcy, np. harper" />
+        <button type="button" class="btn btn-outline-secondary" data-lookup-button>Szukaj</button>
+    </div>
+    <select asp-for="PublisherId" class="form-select">
+        <option value="">— brak wydawcy —</option>
+        @if (Model?.PublisherId is int id)
+        {
+            <option value="@id" selected>@(ViewBag.PublisherName ?? $"#{id}")</option>
+        }
+    </select>
+    <div class="form-text" data-lookup-info>Wpisz co najmniej 2 znaki nazwy wydawcy.</div>
+    <span asp-validation-for="PublisherId" class="text-danger"></span>
+</div>
